@@ -10,7 +10,7 @@ behave==1.2.6
 certifi==2023.7.22
 chardet==3.0.4
 coverage==4.5.4
-docutils==0.15.2
+docutils==0.23.1
 entrypoints==0.3
 execnet==1.7.1
 filelock==3.0.12
